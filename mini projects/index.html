@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus & Habit Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Focus & Habit Tracker</h1>
+  <p class="subtitle">A simple study timer + daily habit checklist</p>
+
+  <!-- ===================== TIMER SECTION ===================== -->
+  <section class="card" id="timer-section">
+    <h2>Focus Timer</h2>
+
+    <div class="timer-display" id="timerDisplay">25:00</div>
+
+    <div class="timer-buttons">
+      <button id="startBtn">Start</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <p class="small-text">Sessions completed today: <span id="sessionCount">0</span></p>
+  </section>
+
+  <!-- ===================== HABIT SECTION ===================== -->
+  <section class="card" id="habit-section">
+    <h2>Habit Tracker</h2>
+
+    <div class="add-habit-row">
+      <input type="text" id="habitInput" placeholder="Enter a habit e.g. Drink water">
+      <button id="addHabitBtn">Add Habit</button>
+    </div>
+
+    <ul id="habitList"></ul>
+  </section>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

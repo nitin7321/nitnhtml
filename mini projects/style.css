@@ -1,0 +1,137 @@
+/* ---------- Basic reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  padding: 30px 20px;
+  max-width: 500px;
+  margin: 0 auto; /* center the page content */
+}
+
+h1 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* ---------- Card style used for both sections ---------- */
+.card {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+/* ---------- Timer ---------- */
+.timer-display {
+  text-align: center;
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  font-family: monospace;
+}
+
+.timer-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+button {
+  padding: 8px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4a90e2;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3a78c2;
+}
+
+.small-text {
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+}
+
+/* ---------- Habit tracker ---------- */
+.add-habit-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+#habitInput {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+#habitList {
+  list-style: none;
+}
+
+#habitList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+#habitList li:last-child {
+  border-bottom: none;
+}
+
+.habit-name {
+  font-size: 14px;
+}
+
+.streak-text {
+  font-size: 12px;
+  color: #666;
+  margin-left: 6px;
+}
+
+.habit-buttons button {
+  padding: 5px 10px;
+  font-size: 12px;
+  margin-left: 6px;
+}
+
+.done-btn.checked {
+  background-color: #4caf50;
+}
+
+.remove-btn {
+  background-color: #e24a4a;
+}
+
+.remove-btn:hover {
+  background-color: #c23a3a;
+}
